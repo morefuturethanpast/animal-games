@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Support · Animal 1: First Friends</title>
+<meta name="description" content="Funktioniert etwas nicht, oder haben Sie eine Idee für das Spiel? Schreiben Sie uns.">
+<meta name="theme-color" content="#000000">
+<link rel="alternate" hreflang="bg" href="https://morefuturethanpast.github.io/animal-games/support/bg/"><link rel="alternate" hreflang="cs" href="https://morefuturethanpast.github.io/animal-games/support/cs/"><link rel="alternate" hreflang="da" href="https://morefuturethanpast.github.io/animal-games/support/da/"><link rel="alternate" hreflang="de" href="https://morefuturethanpast.github.io/animal-games/support/de/"><link rel="alternate" hreflang="el" href="https://morefuturethanpast.github.io/animal-games/support/el/"><link rel="alternate" hreflang="en" href="https://morefuturethanpast.github.io/animal-games/support/en/"><link rel="alternate" hreflang="es" href="https://morefuturethanpast.github.io/animal-games/support/es/"><link rel="alternate" hreflang="et" href="https://morefuturethanpast.github.io/animal-games/support/et/"><link rel="alternate" hreflang="fi" href="https://morefuturethanpast.github.io/animal-games/support/fi/"><link rel="alternate" hreflang="fr" href="https://morefuturethanpast.github.io/animal-games/support/fr/"><link rel="alternate" hreflang="ga" href="https://morefuturethanpast.github.io/animal-games/support/ga/"><link rel="alternate" hreflang="hr" href="https://morefuturethanpast.github.io/animal-games/support/hr/"><link rel="alternate" hreflang="hu" href="https://morefuturethanpast.github.io/animal-games/support/hu/"><link rel="alternate" hreflang="it" href="https://morefuturethanpast.github.io/animal-games/support/it/"><link rel="alternate" hreflang="lt" href="https://morefuturethanpast.github.io/animal-games/support/lt/"><link rel="alternate" hreflang="lv" href="https://morefuturethanpast.github.io/animal-games/support/lv/"><link rel="alternate" hreflang="mt" href="https://morefuturethanpast.github.io/animal-games/support/mt/"><link rel="alternate" hreflang="nl" href="https://morefuturethanpast.github.io/animal-games/support/nl/"><link rel="alternate" hreflang="pl" href="https://morefuturethanpast.github.io/animal-games/support/pl/"><link rel="alternate" hreflang="pt" href="https://morefuturethanpast.github.io/animal-games/support/pt/"><link rel="alternate" hreflang="ro" href="https://morefuturethanpast.github.io/animal-games/support/ro/"><link rel="alternate" hreflang="sk" href="https://morefuturethanpast.github.io/animal-games/support/sk/"><link rel="alternate" hreflang="sl" href="https://morefuturethanpast.github.io/animal-games/support/sl/"><link rel="alternate" hreflang="sv" href="https://morefuturethanpast.github.io/animal-games/support/sv/">
+
+<style>
+@font-face{font-family:"Fraunces";src:url("/animal-games/assets/Fraunces.ttf") format("truetype");font-display:swap}
+:root{--night:#000;--cream:#fff3d6;--cream-dim:#bfae8c;--amber:#f2a93b;--amber-soft:#f7c873;--rule:rgba(255,243,214,.14);
+--serif:"Fraunces",Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}
+html{background:var(--night)}
+body{margin:0;color:var(--cream);font:1.0625rem/1.55 var(--sans);-webkit-text-size-adjust:100%}
+a{color:var(--amber-soft)}
+:focus-visible{outline:2px solid var(--amber-soft);outline-offset:3px;border-radius:6px}
+.wrap{max-width:34rem;margin:0 auto;padding:max(1.25rem,env(safe-area-inset-top)) 1.375rem 3rem}
+.top{display:flex;justify-content:flex-end}
+.top select{font:inherit;font-size:.9375rem;color:var(--cream);background:#000;border:1px solid var(--rule);border-radius:999px;padding:.4rem 2rem .4rem .9rem;
+ appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--amber) 50%),linear-gradient(135deg,var(--amber) 50%,transparent 50%);
+ background-position:right 1rem center,right .7rem center;background-size:.3rem .3rem;background-repeat:no-repeat}
+h1{font-family:var(--serif);font-weight:600;line-height:1.05;margin:0;letter-spacing:-.01em;
+ background:linear-gradient(180deg,#fff6e2 30%,var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-family:var(--serif);font-weight:600;font-size:1.5rem;margin:0 0 .5rem}
+.sub{color:var(--cream-dim);margin:.6rem 0 0}
+.langlist{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--rule);font-size:.875rem;color:var(--cream-dim);line-height:2}
+.langlist a{color:var(--cream-dim);text-decoration:none;margin-right:.9rem;white-space:nowrap}
+.langlist a[aria-current]{color:var(--cream)}
+.langlist a:hover{color:var(--amber-soft)}
+footer{margin-top:1rem;color:var(--cream-dim);font-size:.875rem}
+
+.hero{text-align:center;padding:1.5rem 0 2.25rem}
+.lamp{position:relative;width:11.5rem;height:11.5rem;margin:0 auto 1.25rem}
+.lamp::before{content:"";position:absolute;inset:-35%;border-radius:50%;background:radial-gradient(closest-side,rgba(74,163,255,.5),rgba(74,163,255,.18) 55%,transparent);animation:glow 1.6s ease-out both}
+.lamp img{position:relative;width:100%;height:100%;animation:rise 1.1s .25s cubic-bezier(.2,.8,.2,1) both}
+@keyframes glow{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+h1{font-size:clamp(2.1rem,8.5vw,3rem)}
+.write{margin:0 0 2.5rem;text-align:center}
+.write p{margin:0 0 1rem}
+.mail{display:inline-block;max-width:100%;padding:.95rem 1.5rem;border-radius:999px;background:var(--amber);color:#000;font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.mail:hover{background:var(--amber-soft)}
+.write small{display:block;margin-top:.9rem;color:var(--cream-dim);font-size:.875rem}
+details{border-top:1px solid var(--rule)}
+details:last-of-type{border-bottom:1px solid var(--rule)}
+summary{list-style:none;cursor:pointer;padding:1rem 2rem 1rem 0;position:relative;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:.35rem;top:50%;width:.55rem;height:.55rem;margin-top:-.4rem;border-right:2px solid var(--amber);border-bottom:2px solid var(--amber);transform:rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:rotate(225deg);margin-top:-.1rem}
+details p{margin:0 0 1.1rem}
+footer{text-align:center}.langlist{text-align:center}
+@media (prefers-reduced-motion:reduce){.lamp::before,.lamp img{animation:none}summary::after{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><select aria-label="Sprache" onchange="location.href='/animal-games/support/'+this.value+'/'"><option value="bg">Български</option><option value="cs">Čeština</option><option value="da">Dansk</option><option value="de" selected>Deutsch</option><option value="el">Ελληνικά</option><option value="en">English</option><option value="es">Español</option><option value="et">Eesti</option><option value="fi">Suomi</option><option value="fr">Français</option><option value="ga">Gaeilge</option><option value="hr">Hrvatski</option><option value="hu">Magyar</option><option value="it">Italiano</option><option value="lt">Lietuvių</option><option value="lv">Latviešu</option><option value="mt">Malti</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="pt">Português</option><option value="ro">Română</option><option value="sk">Slovenčina</option><option value="sl">Slovenščina</option><option value="sv">Svenska</option></select></div>
+<header class="hero">
+<div class="lamp"><img src="/animal-games/assets/dog.svg" alt="" width="184" height="184"></div>
+<h1>Hilfe für die Großen</h1>
+<p class="sub">Animal 1: First Friends, für iPhone und Apple Watch</p>
+</header>
+<main>
+<section class="write">
+<p>Funktioniert etwas nicht, oder haben Sie eine Idee für das Spiel? Schreiben Sie uns.</p>
+<a class="mail" href="mailto:animalgames.eu@gmail.com?subject=Animal%201">animalgames.eu@gmail.com</a>
+<small>Bitte senden Sie keine persönlichen Daten Ihres Kindes.</small>
+</section>
+<section>
+<h2>Häufige Fragen</h2>
+<details><summary>Ich höre keine Töne</summary><p>Am iPhone die Lautstärke mit den Seitentasten erhöhen. An der Apple Watch wechselt die Digital Crown das Tier, nutzen Sie daher das Kontrollzentrum: Seitentaste drücken, auf Lautstärke tippen und den Regler nach oben ziehen.</p></details>
+<details><summary>Wie verlasse ich das Spiel auf der Apple Watch?</summary><p>Drücken Sie die Digital Crown, wie bei jeder App.</p></details>
+<details><summary>Braucht das Spiel Internet?</summary><p>Nein. Alles steckt in der App, sie funktioniert offline.</p></details>
+<details><summary>Ich habe ein neues iPhone oder eine neue Apple Watch</summary><p>Laden Sie das Spiel mit demselben Apple Account erneut aus dem App Store. Sie zahlen nicht noch einmal. Mit aktivierter Familienfreigabe kann auch Ihre Familie es laden.</p></details>
+<details><summary>Wie bekomme ich eine Erstattung?</summary><p>Zahlungen laufen über Apple. Eine Erstattung beantragen Sie unter <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></details>
+<details><summary>Welche Daten sammelt das Spiel?</summary><p>Keine. Lesen Sie die <a href="/animal-games/privacy/de/">Datenschutzerklärung</a>.</p></details>
+</section>
+</main>
+<nav class="langlist" aria-label="Sprache"><a href="/animal-games/support/bg/" lang="bg" hreflang="bg">Български</a><a href="/animal-games/support/cs/" lang="cs" hreflang="cs">Čeština</a><a href="/animal-games/support/da/" lang="da" hreflang="da">Dansk</a><a href="/animal-games/support/de/" lang="de" hreflang="de" aria-current="page">Deutsch</a><a href="/animal-games/support/el/" lang="el" hreflang="el">Ελληνικά</a><a href="/animal-games/support/en/" lang="en" hreflang="en">English</a><a href="/animal-games/support/es/" lang="es" hreflang="es">Español</a><a href="/animal-games/support/et/" lang="et" hreflang="et">Eesti</a><a href="/animal-games/support/fi/" lang="fi" hreflang="fi">Suomi</a><a href="/animal-games/support/fr/" lang="fr" hreflang="fr">Français</a><a href="/animal-games/support/ga/" lang="ga" hreflang="ga">Gaeilge</a><a href="/animal-games/support/hr/" lang="hr" hreflang="hr">Hrvatski</a><a href="/animal-games/support/hu/" lang="hu" hreflang="hu">Magyar</a><a href="/animal-games/support/it/" lang="it" hreflang="it">Italiano</a><a href="/animal-games/support/lt/" lang="lt" hreflang="lt">Lietuvių</a><a href="/animal-games/support/lv/" lang="lv" hreflang="lv">Latviešu</a><a href="/animal-games/support/mt/" lang="mt" hreflang="mt">Malti</a><a href="/animal-games/support/nl/" lang="nl" hreflang="nl">Nederlands</a><a href="/animal-games/support/pl/" lang="pl" hreflang="pl">Polski</a><a href="/animal-games/support/pt/" lang="pt" hreflang="pt">Português</a><a href="/animal-games/support/ro/" lang="ro" hreflang="ro">Română</a><a href="/animal-games/support/sk/" lang="sk" hreflang="sk">Slovenčina</a><a href="/animal-games/support/sl/" lang="sl" hreflang="sl">Slovenščina</a><a href="/animal-games/support/sv/" lang="sv" hreflang="sv">Svenska</a></nav>
+<footer>© 2026 Animal Games</footer>
+</div>
+</body>
+</html>
