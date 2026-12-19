@@ -108,7 +108,9 @@ def privacy(lang, is_root=False):
     body = f"""<header><h1>{e(t['p_title'])}</h1><p class="sub">Animal 1: First Friends</p></header>
 <main>
 <p><strong>{e(t['p_lead'])}</strong> {e(t['p_body'])}</p>
+<p><strong>{e(t['p_watch_lead'])}</strong> {e(t['p_watch'])}</p>
 <p><strong>{e(t['p_crash_lead'])}</strong> {e(t['p_crash']).replace('{path}', e(t['path']))}</p>
+<p><strong>{e(t['p_mail_lead'])}</strong> {e(t['p_mail'])}</p>
 <p>{e(t['p_site'])}</p>
 <p class="foot">{e(t['p_foot'])} · <a href="mailto:{EMAIL}">{EMAIL}</a></p>
 </main>"""
