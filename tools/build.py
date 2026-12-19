@@ -11,9 +11,11 @@ RAP = '<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>'
 e = html.escape
 
 CSS = r"""
-@font-face{font-family:"Fraunces";src:url("/animal-games/assets/Fraunces.ttf") format("truetype");font-display:swap}
-:root{--night:#000;--cream:#fff3d6;--cream-dim:#bfae8c;--amber:#f2a93b;--amber-soft:#f7c873;--rule:rgba(255,243,214,.14);
---serif:"Fraunces",Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif}
+@font-face{font-family:"Fraunces";src:url("/animal-games/assets/Fraunces.ttf") format("truetype");font-weight:600;font-display:swap}
+@font-face{font-family:"Fraunces";src:url("/animal-games/assets/Fraunces-Black.ttf") format("truetype");font-weight:900;font-display:swap}
+@font-face{font-family:"Literata";src:url("/animal-games/assets/Literata.ttf") format("truetype");font-weight:600 900;font-display:swap;unicode-range:U+0370-03FF,U+1F00-1FFF,U+0400-04FF}
+:root{--night:#000;--cream:#fff6e2;--cream-dim:#bfae8c;--amber:#f2a93b;--amber-soft:#f7c873;--rule:rgba(255,246,226,.14);
+--serif:"Fraunces","Literata",Georgia,serif;--sans:ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
 *{box-sizing:border-box}
 html{background:var(--night)}
 body{margin:0;color:var(--cream);font:1.0625rem/1.55 var(--sans);-webkit-text-size-adjust:100%}
@@ -24,8 +26,8 @@ a{color:var(--amber-soft)}
 .top select{font:inherit;font-size:.9375rem;color:var(--cream);background:#000;border:1px solid var(--rule);border-radius:999px;padding:.4rem 2rem .4rem .9rem;
  appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--amber) 50%),linear-gradient(135deg,var(--amber) 50%,transparent 50%);
  background-position:right 1rem center,right .7rem center;background-size:.3rem .3rem;background-repeat:no-repeat}
-h1{font-family:var(--serif);font-weight:600;line-height:1.05;margin:0;letter-spacing:-.01em;
- background:linear-gradient(180deg,#fff6e2 30%,var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font-family:var(--serif);font-weight:900;line-height:1.05;margin:0;letter-spacing:-.01em;
+ background:linear-gradient(180deg,var(--cream) 30%,var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
 h2{font-family:var(--serif);font-weight:600;font-size:1.5rem;margin:0 0 .5rem}
 .sub{color:var(--cream-dim);margin:.6rem 0 0}
 .langlist{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--rule);font-size:.875rem;color:var(--cream-dim);line-height:2}
@@ -38,7 +40,7 @@ footer{margin-top:1rem;color:var(--cream-dim);font-size:.875rem}
 SUPPORT_CSS = r"""
 .hero{text-align:center;padding:1.5rem 0 2.25rem}
 .lamp{position:relative;width:11.5rem;height:11.5rem;margin:0 auto 1.25rem}
-.lamp::before{content:"";position:absolute;inset:-35%;border-radius:50%;background:radial-gradient(closest-side,rgba(74,163,255,.5),rgba(74,163,255,.18) 55%,transparent);animation:glow 1.6s ease-out both}
+.lamp::before{content:"";position:absolute;inset:-35%;border-radius:50%;background:radial-gradient(closest-side,rgba(74,163,255,.5),rgba(74,163,255,.25) 55%,transparent);animation:glow 1.6s ease-out both}
 .lamp img{position:relative;width:100%;height:100%;animation:rise 1.1s .25s cubic-bezier(.2,.8,.2,1) both}
 @keyframes glow{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
 @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
@@ -63,7 +65,7 @@ PRIVACY_CSS = r"""
 h1{font-size:clamp(2.1rem,8.5vw,2.75rem);margin-top:2rem}
 .sub{margin-bottom:2rem}
 main p{margin:0 0 1.1rem}
-main strong{color:#fff6e2}
+main strong{color:var(--cream)}
 .foot{color:var(--cream-dim);font-size:.9375rem;margin-top:1.75rem}
 """
 
