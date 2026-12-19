@@ -122,7 +122,7 @@ def support(lang, is_root=False):
         qa += f"<details><summary>{e(t[f'q{i}'])}</summary><p>{a}</p></details>\n"
     body = f"""<header class="hero">
 <div class="lamp"><img src="{BASE}assets/dog.svg" alt="" width="184" height="184"></div>
-<h1>{e(t['h1'])}</h1>
+<h1>{e(t['s_title'])}</h1>
 <p class="sub">{e(t['sub'])}</p>
 </header>
 <main>
