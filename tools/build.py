@@ -103,7 +103,7 @@ def page(kind, lang, title, desc, body, extra_css, is_root=False):
 
 def privacy(lang, is_root=False):
     t = L[lang]
-    body = f"""<header><h1>{e(t['p_title'])}</h1><p class="sub">Animal 1: First Friends</p></header>
+    body = f"""<header><h1>{e(t['p_title'])}</h1><p class="sub">{e(t['game'])}</p></header>
 <main>
 <p><strong>{e(t['p_lead'])}</strong> {e(t['p_body'])}</p>
 <p><strong>{e(t['p_watch_lead'])}</strong> {e(t['p_watch'])}</p>
@@ -125,7 +125,7 @@ def support(lang, is_root=False):
     body = f"""<header class="hero">
 <div class="lamp"><img src="{BASE}assets/dog.svg" alt="" width="184" height="184"></div>
 <h1>{e(t['s_title'])}</h1>
-<p class="sub">{e(t['sub'])}</p>
+<p class="sub">{e(t['sub'].replace('{game}', t['game']))}</p>
 </header>
 <main>
 <section class="write">
@@ -137,7 +137,7 @@ def support(lang, is_root=False):
 <h2>{e(t['faq'])}</h2>
 {qa}</section>
 </main>"""
-    return page("support", lang, f"{t['s_title']} · Animal 1: First Friends", t["write"], body, SUPPORT_CSS, is_root)
+    return page("support", lang, f"{t['s_title']} · {t['game']}", t["write"], body, SUPPORT_CSS, is_root)
 
 for kind, fn in (("privacy", privacy), ("support", support)):
     for l in ORDER:
