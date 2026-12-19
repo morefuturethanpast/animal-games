@@ -3,6 +3,10 @@ Uso: python3 -I tools/build.py <pasta do site>"""
 import sys, os, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from strings import L, ORDER
+import json
+# Nome do jogo: cópia de tools/nome_do_jogo.json do app (única fonte). Idioma sem nome dá erro.
+_NOMES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "nome_do_jogo.json"), encoding="utf-8"))
+for _l in L: L[_l]["game"] = "%s: %s" % (_NOMES["serie"], _NOMES["nomes"]["pt-BR" if _l == "pt" else _l])
 
 ROOT = sys.argv[1]
 BASE = "/animal-games/"
@@ -71,6 +75,8 @@ def page(kind, lang, title, desc, body, extra_css, is_root=False):
     t = L[lang]
     opts = "".join('<option value="%s"%s>%s</option>' % (l, " selected" if l == lang else "", e(L[l]["name"])) for l in ORDER)
     sel = '<select class="langsel" aria-label="%s" onchange="location.href=\'%s%s/\'+this.value+\'/\'">%s</select>' % (e(t['langs']), BASE, kind, opts)
+    other_kind, other_title = ("support", t["s_title"]) if kind == "privacy" else ("privacy", t["p_title"])
+    other = '<a href="%s%s/%s/">%s</a>' % (BASE, other_kind, lang, e(other_title))
     alts = "".join('<link rel="alternate" hreflang="%s" href="https://morefuturethanpast.github.io%s%s/%s/">' % (l, BASE, kind, l) for l in ORDER)
     redirect = ""
     if is_root:
@@ -95,7 +101,7 @@ def page(kind, lang, title, desc, body, extra_css, is_root=False):
 <div class="top">{sel}</div>
 {body}
 <div class="langlist">{sel}</div>
-<footer>© 2026 Animal Games</footer>
+<footer>© 2026 Animal Games · {other}</footer>
 </div>
 </body>
 </html>
