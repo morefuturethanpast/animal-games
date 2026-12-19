@@ -23,17 +23,15 @@ a{color:var(--amber-soft)}
 :focus-visible{outline:2px solid var(--amber-soft);outline-offset:3px;border-radius:6px}
 .wrap{max-width:34rem;margin:0 auto;padding:max(1.25rem,env(safe-area-inset-top)) 1.375rem 3rem}
 .top{display:flex;justify-content:flex-end}
-.top select{font:inherit;font-size:.9375rem;color:var(--cream);background:#000;border:1px solid var(--rule);border-radius:999px;padding:.4rem 2rem .4rem .9rem;
+.langsel{font:inherit;font-size:.9375rem;color:var(--cream);background:#000;border:1px solid var(--rule);border-radius:999px;padding:.4rem 2rem .4rem .9rem;
  appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--amber) 50%),linear-gradient(135deg,var(--amber) 50%,transparent 50%);
  background-position:right 1rem center,right .7rem center;background-size:.3rem .3rem;background-repeat:no-repeat}
 h1{font-family:var(--serif);font-weight:900;line-height:1.05;margin:0;letter-spacing:-.01em;
  background:linear-gradient(180deg,var(--cream) 30%,var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
 h2{font-family:var(--serif);font-weight:600;font-size:1.5rem;margin:0 0 .5rem}
 .sub{color:var(--cream-dim);margin:.6rem 0 0}
-.langlist{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--rule);font-size:.875rem;color:var(--cream-dim);line-height:2}
-.langlist a{color:var(--cream-dim);text-decoration:none;margin-right:.9rem;white-space:nowrap}
-.langlist a[aria-current]{color:var(--cream)}
-.langlist a:hover{color:var(--amber-soft)}
+.langsel:hover{border-color:var(--amber-soft)}
+.langlist{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
 footer{margin-top:1rem;color:var(--cream-dim);font-size:.875rem}
 """
 
@@ -72,7 +70,7 @@ main strong{color:var(--cream)}
 def page(kind, lang, title, desc, body, extra_css, is_root=False):
     t = L[lang]
     opts = "".join('<option value="%s"%s>%s</option>' % (l, " selected" if l == lang else "", e(L[l]["name"])) for l in ORDER)
-    links = "".join('<a href="%s%s/%s/" lang="%s" hreflang="%s"%s>%s</a>' % (BASE, kind, l, l, l, ' aria-current="page"' if l == lang else "", e(L[l]["name"])) for l in ORDER)
+    sel = '<select class="langsel" aria-label="%s" onchange="location.href=\'%s%s/\'+this.value+\'/\'">%s</select>' % (e(t['langs']), BASE, kind, opts)
     alts = "".join('<link rel="alternate" hreflang="%s" href="https://morefuturethanpast.github.io%s%s/%s/">' % (l, BASE, kind, l) for l in ORDER)
     redirect = ""
     if is_root:
@@ -94,9 +92,9 @@ def page(kind, lang, title, desc, body, extra_css, is_root=False):
 </head>
 <body>
 <div class="wrap">
-<div class="top"><select aria-label="{e(t['langs'])}" onchange="location.href='{BASE}{kind}/'+this.value+'/'">{opts}</select></div>
+<div class="top">{sel}</div>
 {body}
-<nav class="langlist" aria-label="{e(t['langs'])}">{links}</nav>
+<div class="langlist">{sel}</div>
 <footer>© 2026 Animal Games</footer>
 </div>
 </body>

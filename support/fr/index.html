@@ -21,17 +21,15 @@ a{color:var(--amber-soft)}
 :focus-visible{outline:2px solid var(--amber-soft);outline-offset:3px;border-radius:6px}
 .wrap{max-width:34rem;margin:0 auto;padding:max(1.25rem,env(safe-area-inset-top)) 1.375rem 3rem}
 .top{display:flex;justify-content:flex-end}
-.top select{font:inherit;font-size:.9375rem;color:var(--cream);background:#000;border:1px solid var(--rule);border-radius:999px;padding:.4rem 2rem .4rem .9rem;
+.langsel{font:inherit;font-size:.9375rem;color:var(--cream);background:#000;border:1px solid var(--rule);border-radius:999px;padding:.4rem 2rem .4rem .9rem;
  appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--amber) 50%),linear-gradient(135deg,var(--amber) 50%,transparent 50%);
  background-position:right 1rem center,right .7rem center;background-size:.3rem .3rem;background-repeat:no-repeat}
 h1{font-family:var(--serif);font-weight:900;line-height:1.05;margin:0;letter-spacing:-.01em;
  background:linear-gradient(180deg,var(--cream) 30%,var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
 h2{font-family:var(--serif);font-weight:600;font-size:1.5rem;margin:0 0 .5rem}
 .sub{color:var(--cream-dim);margin:.6rem 0 0}
-.langlist{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--rule);font-size:.875rem;color:var(--cream-dim);line-height:2}
-.langlist a{color:var(--cream-dim);text-decoration:none;margin-right:.9rem;white-space:nowrap}
-.langlist a[aria-current]{color:var(--cream)}
-.langlist a:hover{color:var(--amber-soft)}
+.langsel:hover{border-color:var(--amber-soft)}
+.langlist{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
 footer{margin-top:1rem;color:var(--cream-dim);font-size:.875rem}
 
 .hero{text-align:center;padding:1.5rem 0 2.25rem}
@@ -59,7 +57,7 @@ footer{text-align:center}.langlist{text-align:center}
 </head>
 <body>
 <div class="wrap">
-<div class="top"><select aria-label="Langue" onchange="location.href='/animal-games/support/'+this.value+'/'"><option value="bg">Български</option><option value="cs">Čeština</option><option value="da">Dansk</option><option value="de">Deutsch</option><option value="el">Ελληνικά</option><option value="en">English</option><option value="es">Español</option><option value="et">Eesti</option><option value="fi">Suomi</option><option value="fr" selected>Français</option><option value="ga">Gaeilge</option><option value="hr">Hrvatski</option><option value="hu">Magyar</option><option value="it">Italiano</option><option value="lt">Lietuvių</option><option value="lv">Latviešu</option><option value="mt">Malti</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="pt">Português</option><option value="ro">Română</option><option value="sk">Slovenčina</option><option value="sl">Slovenščina</option><option value="sv">Svenska</option></select></div>
+<div class="top"><select class="langsel" aria-label="Langue" onchange="location.href='/animal-games/support/'+this.value+'/'"><option value="bg">Български</option><option value="cs">Čeština</option><option value="da">Dansk</option><option value="de">Deutsch</option><option value="el">Ελληνικά</option><option value="en">English</option><option value="es">Español</option><option value="et">Eesti</option><option value="fi">Suomi</option><option value="fr" selected>Français</option><option value="ga">Gaeilge</option><option value="hr">Hrvatski</option><option value="hu">Magyar</option><option value="it">Italiano</option><option value="lt">Lietuvių</option><option value="lv">Latviešu</option><option value="mt">Malti</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="pt">Português</option><option value="ro">Română</option><option value="sk">Slovenčina</option><option value="sl">Slovenščina</option><option value="sv">Svenska</option></select></div>
 <header class="hero">
 <div class="lamp"><img src="/animal-games/assets/dog.svg" alt="" width="184" height="184"></div>
 <h1>Assistance</h1>
@@ -81,7 +79,7 @@ footer{text-align:center}.langlist{text-align:center}
 <details><summary>Quelles données le jeu collecte-t-il ?</summary><p>Aucune. Lisez la <a href="/animal-games/privacy/fr/">politique de confidentialité</a>.</p></details>
 </section>
 </main>
-<nav class="langlist" aria-label="Langue"><a href="/animal-games/support/bg/" lang="bg" hreflang="bg">Български</a><a href="/animal-games/support/cs/" lang="cs" hreflang="cs">Čeština</a><a href="/animal-games/support/da/" lang="da" hreflang="da">Dansk</a><a href="/animal-games/support/de/" lang="de" hreflang="de">Deutsch</a><a href="/animal-games/support/el/" lang="el" hreflang="el">Ελληνικά</a><a href="/animal-games/support/en/" lang="en" hreflang="en">English</a><a href="/animal-games/support/es/" lang="es" hreflang="es">Español</a><a href="/animal-games/support/et/" lang="et" hreflang="et">Eesti</a><a href="/animal-games/support/fi/" lang="fi" hreflang="fi">Suomi</a><a href="/animal-games/support/fr/" lang="fr" hreflang="fr" aria-current="page">Français</a><a href="/animal-games/support/ga/" lang="ga" hreflang="ga">Gaeilge</a><a href="/animal-games/support/hr/" lang="hr" hreflang="hr">Hrvatski</a><a href="/animal-games/support/hu/" lang="hu" hreflang="hu">Magyar</a><a href="/animal-games/support/it/" lang="it" hreflang="it">Italiano</a><a href="/animal-games/support/lt/" lang="lt" hreflang="lt">Lietuvių</a><a href="/animal-games/support/lv/" lang="lv" hreflang="lv">Latviešu</a><a href="/animal-games/support/mt/" lang="mt" hreflang="mt">Malti</a><a href="/animal-games/support/nl/" lang="nl" hreflang="nl">Nederlands</a><a href="/animal-games/support/pl/" lang="pl" hreflang="pl">Polski</a><a href="/animal-games/support/pt/" lang="pt" hreflang="pt">Português</a><a href="/animal-games/support/ro/" lang="ro" hreflang="ro">Română</a><a href="/animal-games/support/sk/" lang="sk" hreflang="sk">Slovenčina</a><a href="/animal-games/support/sl/" lang="sl" hreflang="sl">Slovenščina</a><a href="/animal-games/support/sv/" lang="sv" hreflang="sv">Svenska</a></nav>
+<div class="langlist"><select class="langsel" aria-label="Langue" onchange="location.href='/animal-games/support/'+this.value+'/'"><option value="bg">Български</option><option value="cs">Čeština</option><option value="da">Dansk</option><option value="de">Deutsch</option><option value="el">Ελληνικά</option><option value="en">English</option><option value="es">Español</option><option value="et">Eesti</option><option value="fi">Suomi</option><option value="fr" selected>Français</option><option value="ga">Gaeilge</option><option value="hr">Hrvatski</option><option value="hu">Magyar</option><option value="it">Italiano</option><option value="lt">Lietuvių</option><option value="lv">Latviešu</option><option value="mt">Malti</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="pt">Português</option><option value="ro">Română</option><option value="sk">Slovenčina</option><option value="sl">Slovenščina</option><option value="sv">Svenska</option></select></div>
 <footer>© 2026 Animal Games</footer>
 </div>
 </body>
