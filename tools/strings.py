@@ -1,5 +1,5 @@
-# Textos das páginas de privacidade e suporte, nos 24 idiomas oficiais da UE.
-# {link} = link da Apple ou da política; {path} = caminho nos Ajustes.
+# Texts for the privacy and support pages, in the 24 official EU languages.
+# {link} = Apple or policy link; {path} = path in Settings.
 L = {}
 
 L["en"] = dict(name="English",

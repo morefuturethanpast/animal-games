@@ -1,10 +1,10 @@
-"""Gera privacy/ e support/ em 24 idiomas a partir de tools/strings.py.
-Uso: python3 -I tools/build.py <pasta do site>"""
+"""Builds privacy/ and support/ in 24 languages from tools/strings.py.
+Usage: python3 -I tools/build.py <site folder>"""
 import sys, os, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from strings import L, ORDER
 import json
-# Nome do jogo: cópia de tools/nome_do_jogo.json do app (única fonte). Idioma sem nome dá erro.
+# Game name per language, from tools/nome_do_jogo.json. A language without a name fails.
 _NOMES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "nome_do_jogo.json"), encoding="utf-8"))
 for _l in L: L[_l]["game"] = "%s: %s" % (_NOMES["serie"], _NOMES["nomes"]["pt-BR" if _l == "pt" else _l])
 

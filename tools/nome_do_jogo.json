@@ -1,5 +1,4 @@
 {
- "_leia": "Nome do jogo em cada idioma. Única fonte: app (tools/build_strings.py), letreiros (tools/build_title.py), loja (tools/loja/textos.py) e site (copiar para tools/nome_do_jogo.json do repo animal-games). Mudou aqui: rodar build_strings.py, build_title.py e o build do site.",
  "serie": "Animal 1",
  "nomes": {
   "en": "First Friends",
