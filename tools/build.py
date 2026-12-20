@@ -107,6 +107,9 @@ def page(kind, lang, title, desc, body, extra_css, is_root=False):
 </html>
 """
 
+GOOGLE = '<a href="https://policies.google.com/privacy/frameworks">policies.google.com/privacy/frameworks</a>'
+GITHUB = '<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>'
+
 def privacy(lang, is_root=False):
     t = L[lang]
     body = f"""<header><h1>{e(t['p_title'])}</h1><p class="sub">{e(t['game'])}</p></header>
@@ -114,8 +117,8 @@ def privacy(lang, is_root=False):
 <p><strong>{e(t['p_lead'])}</strong> {e(t['p_body'])}</p>
 <p><strong>{e(t['p_watch_lead'])}</strong> {e(t['p_watch'])}</p>
 <p><strong>{e(t['p_crash_lead'])}</strong> {e(t['p_crash']).replace('{path}', e(t['path']))}</p>
-<p><strong>{e(t['p_mail_lead'])}</strong> {e(t['p_mail'])}</p>
-<p>{e(t['p_site'])}</p>
+<p><strong>{e(t['p_mail_lead'])}</strong> {e(t['p_mail']).replace('{u}', GOOGLE)}</p>
+<p>{e(t['p_site']).replace('GitHub', GITHUB, 1)}</p>
 <p class="foot">{e(t['p_foot'])} · <a href="mailto:{EMAIL}">{EMAIL}</a></p>
 </main>"""
     return page("privacy", lang, f"{t['p_title']} · Animal Games", t["p_lead"], body, PRIVACY_CSS, is_root)
